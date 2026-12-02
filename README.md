@@ -5,9 +5,8 @@
 The platform provides secure JWT-based authentication, role-based access control (RBAC), automatic seat inventory management, and booking price calculation.
 
 Live Project
-
-- **Live API: https://event-hive-ruby.vercel.app
-- **GitHub Repository:
+Live API: https://event-hive-ruby.vercel.app
+GitHub Repository:https://github.com/junaiedshakil/EventHive.git
 
 
 Key Features
